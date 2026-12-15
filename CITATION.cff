@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "india-pet-heat-data: hourly and monthly feels-like heat for 25 Indian cities, 2001-2025"
+type: dataset
+authors:
+  - family-names: Reddiar
+    given-names: Sunderbharathi
+    website: "https://pawsitivepost.in/about-the-author/"
+repository-code: "https://github.com/sunderbharathi/india-pet-heat-data"
+url: "https://pawsitivepost.in/heat-monsoon-atlas/"
+license: CC-BY-4.0
+date-released: "2026-12-15"
+abstract: "Planning data on how hot it feels in 25 Indian cities, by hour and month, derived from NASA POWER (MERRA-2) data. Not veterinary advice."
+keywords:
+  - India
+  - heat index
+  - dog walks
+  - NASA POWER
